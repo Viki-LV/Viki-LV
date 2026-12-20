@@ -3,7 +3,7 @@
 **Junior WordPress / WooCommerce Developer** based in Warsaw, Poland.
 I build online stores and websites end to end: from a Figma design and a custom theme to catalog, checkout and launch.
 
-🔭 Open to full-time and part-time roles (remote or office in Warsaw) and freelance projects.
+Open to full-time and part-time roles (remote or office in Warsaw) and freelance projects.
 
 ---
 
