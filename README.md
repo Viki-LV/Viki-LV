@@ -33,4 +33,4 @@ Custom WordPress theme · WooCommerce templates · SCSS · vanilla JS · respons
 Ukrainian (native) · English (B2) · Polish (B1+)
 
 #### 📫 Contact
-🌐 [Portfolio](https://viki-lv.github.io) · [LinkedIn](https://www.linkedin.com/in/viktoriia-lavreniuk)
+[LinkedIn](https://www.linkedin.com/in/viktoriia-lavreniuk)
